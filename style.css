@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background: #080d1a;
+color: white;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 25px 8%;
+background: #101a30;
+}
+
+header h2 {
+color: #00c8ff;
+font-size: 30px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 25px;
+font-size: 16px;
+}
+
+nav a:hover {
+color: #00c8ff;
+}
+
+section {
+padding: 100px 8%;
+text-align: center;
+}
+
+#home {
+min-height: 450px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+#home h1 {
+font-size: 45px;
+margin-bottom: 20px;
+}
+
+#home p {
+font-size: 20px;
+color: #b8c5d9;
+}
+
+button {
+margin-top: 25px;
+padding: 14px 30px;
+background: #00c8ff;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+cursor: pointer;
+
+#services {
+    background: #101a30;
+    padding: 80px 8%;
+}
+
+#services h2 {
+    font-size: 36px;
+    color: #00c8ff;
+    margin-bottom: 40px;
+}
+
+.service-box {
+    display: inline-block;
+    width: 40%;
+    margin: 15px;
+    padding: 30px;
+    background: #1c2b45;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-8px);
+    background: #263c5c;
+}
+
+.service-box h3 {
+    color: #00c8ff;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    color: white;
+    line-height: 1.6;
+}
+/* Professional Card Design */
+
+.service-box {
+    box-shadow: 0 5px 20px rgba(0, 200, 255, 0.08);
+    border: 1px solid rgba(0, 200, 255, 0.15);
+}
+
+.service-box:hover {
+    box-shadow: 0 10px 30px rgba(0, 200, 255, 0.2);
+    border-color: #00c8ff;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    .service-box {
+        width: 90%;
+        margin: 10px auto;
+        display: block;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+}/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    .service-box {
+        width: 90%;
+        margin: 10px auto;
+        display: block;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+}
+/* Professional Header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+header h2 {
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+header h2:hover {
+    text-shadow: 0 0 12px #00c8ff;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-shadow: 0 0 10px #00c8ff;
+}
